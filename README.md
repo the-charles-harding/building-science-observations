@@ -1,30 +1,25 @@
-# Building Science Observations — Storm Event Data Analysis
+# Building Science Observations — Significant Impact Data Analysis
 
-Welcome to Charles Hardings' building science archive. This contains curated reports covering anomalies and large impacts to the local community surrounding the property. 
+Welcome to Charles Hardings' building science archive. This contains curated reports covering estate-specific anomalies and large impacts to the local community surrounding observed properties. 
 
 ---
 
-## Latest Report: **[LPS003 - Hurricane Isaias](./2026/LPS003%20-%20Hurricane%20Isaias.pdf)**
+## **Latest Report: [LPS005 - Low Pressure System Five](./2026/LPS004%20-%20Low%20Pressure%20System%Five.pdf)**
 
-**Audit Window:** October 9, 2026 – October 11, 2026  
-**Primary Impact:** Facilities Envelope Hydrology, Wind Exposure & Infrastructure Resilience  
-**Architect's Note:** *"Several features of the envelope were tested and compromised. We will be taking active measures in mitigating the risks exposed by this event."* — **Charles Harding**
-
-### Key Observations & Telemetry
-* **Peak Environmental Metrics:** Recorded a minimum pressure of **1003.0 mb**, maximum pressure of **1016.98 mb**, maximum wind speed of **51.5 mph**, and total rainfall of **2.77 in (70.35 mm)**.
-* **Envelope & Moisture Intrusion:** Significant water intrusion occurred via the west and north basement walls due to groundwater saturation/hydrostatic pressure. Additional water entered through the crawlspace vents (windblown rain) and the fireplace.
-* **Relative Humidity Anomalies:** Basement relative humidity (Kelvin station) spiked from a 30% baseline to nearly 50% during peak rainfall.
-* **Infrastructure Resilience:** Property lost internet access on 10/09/2026. Backed up by UPS and G2 stations, observation continuousness remained unaffected. First-generation stations experienced clock drift due to lost internet sync, whereas second-generation stations maintained high resolution without drift relative to each other.
+**Audit Window:** December 13, 2026 – December 16, 2026  
+**Primary Impact:** Mild wind and rain. Mesoscale “Heartbeat” Anomaly & Convective Outflow Couplet observed in barometric pressure data.
 
 ### Executive Summary
-Between **October 9, 2026, and October 11, 2026**, Low Pressure System 003 (Hurricane Isaias) impacted the facilities envelope primarily with excess winds and rain. Contributing stations captured critical telemetry detailing barometric pressure drops, rainfall intensity, wind vector dynamics, and envelope water intrusion under severe weather conditions.
+This is the fifth low pressure system to impact the ‘Goldilocks’ property currently being measured
+by contributors of The Regulus Project. “The Goldilocks property isn’t ballooning! Huge relief in
+that discovery.”- Charles Harding
 
 | Metric | Recorded Value | Notes |
 | :--- | :--- | :--- |
-| **Min Barometric Pressure** | `1003.0 mb` | Pressure drop observed during system impact |
-| **Max Barometric Pressure** | `1016.98 mb` | Pre-storm/post-storm recovery baseline |
-| **Max Wind Speed** | `51.5 mph` | Recorded at rooftop station Polaris |
-| **Total Rainfall** | `2.77 in (70.35 mm)` | Aggregated rainfall across event window |
+| **Min Barometric Pressure** | `1003.93 hPa` | Pressure drop observed during system impact |
+| **Max Barometric Pressure** | `1024.1 hPa` | Pre-storm/post-storm recovery baseline |
+| **Max Wind Speed** | `27.49 mph` | Recorded at rooftop station Polaris |
+| **Total Rainfall** | `0.65 in (16.51 mm)` | Aggregated rainfall across event window |
 
 ---
 
@@ -33,16 +28,28 @@ Between **October 9, 2026, and October 11, 2026**, Low Pressure System 003 (Hurr
 
 ## Earlier Reports
 
-### **[LPS002 - Low Pressure System 002](./2026/LPS002%20-%20Generic%20Low%20Pressure%20System%202/LPS002%20-%20Storm%20Report.pdf)**
-* **Audit Window:** October 2, 2026 – October 7, 2026
-* **Key Metrics:** Min Pressure: `1013.21 mb` (Calibrated to MSLP) | Max Wind: `24.18 mph` | Total Rainfall: `3.78 in`
-* **Primary Impact:** Basement water seepage along the west wall drove relative humidity from 30% to 50%.
 
-### **[LPS001 - Tropical Storm Arthur](./2026/LPS001%20-%20Tropical%20Storm%20Arthur/Tropical%20Storm%20Arthur%20-%206-20-26.pdf)**
-* **Audit Window:** June 15, 2026 – June 20, 2026
-* **Key Metrics:** Min Pressure: `997.65 hPa` (Uncalibrated to MSLP) | Max Wind: `43.22 mph` | Total Rainfall: `4.79 in`
-* **Primary Impact:** Initial station network telemetry capturing localized atmospheric degradation and envelope performance.
+---
 
+### **[LPS004 - Low Pressure System Four](./2026/LPS004%20-%20Low%20Pressure%20System%20Four.pdf)**
+More information available within the compiled report. Observed November 24, 2026 – November 27, 2026.
+
+| Metric | Recorded Value | Notes |
+| :--- | :--- | :--- |
+| **Min Barometric Pressure** | `1009.87 hPa` | Pressure drop observed during system impact |
+| **Max Barometric Pressure** | `1021.75 hPa` | Pre-storm/post-storm recovery baseline |
+| **Max Wind Speed** | `29.15 mph` | Recorded at rooftop station Polaris |
+| **Total Rainfall** | `0.98 in (24.89 mm)` | Aggregated rainfall across event window |
+
+### **[LPS003 - Hurricane Isaias](./2026/LPS003%20-%20Hurricane%20Isaias.pdf)**
+More information available within the compiled report. Observed October 9, 2026 – October 11, 2026.
+
+| Metric | Recorded Value | Notes |
+| :--- | :--- | :--- |
+| **Min Barometric Pressure** | `1003.0 mb` | Pressure drop observed during system impact |
+| **Max Barometric Pressure** | `1016.98 mb` | Pre-storm/post-storm recovery baseline |
+| **Max Wind Speed** | `51.5 mph` | Recorded at rooftop station Polaris |
+| **Total Rainfall** | `2.77 in (70.35 mm)` | Aggregated rainfall across event window |
 
 ---
 

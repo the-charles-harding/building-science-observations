@@ -1,4 +1,4 @@
-# Report Catalog
+# Report Catalog - Calendar Year 2026
 
 ## **[LPS001 - Tropical Storm Arthur (June 2026)](./2026/LPS001%20-%20Tropical%20Storm%20Arthur/Tropical%20Storm%20Arthur%20-%206-20-26.pdf)**
 
@@ -68,6 +68,47 @@ Between **October 9, 2026, and October 11, 2026**, Low Pressure System 003 (Hurr
 | **Max Barometric Pressure** | `1016.98 mb` | Pre-storm/post-storm recovery baseline |
 | **Max Wind Speed** | `51.5 mph` | Recorded at rooftop station Polaris |
 | **Total Rainfall** | `2.77 in (70.35 mm)` | Aggregated rainfall across event window |
+
+
+---
+
+## **[LPS004 - Low Pressure System Four](./2026/LPS004%20-%20Low%20Pressure%20System%20Four.pdf)**
+
+**Audit Window:** November 24, 2026 – November 27, 2026  
+**Primary Impact:** Mild wind. 
+
+### Key Observations & Telemetry
+* **Peak Environmental Metrics:** Recorded a minimum pressure of **1009.87 hPa**, maximum pressure of **1021.75 hPa**, maximum wind speed of **29.15.5 mph**, and total rainfall of **0.98 in (24.89 mm)**.
+* **Envelope & Moisture Intrusion:** Airborne and groundwater intrusion notated in sub-floor areas like the Crawlspace and Basement areas.
+
+### Executive Summary
+Between **November 24, 2026, and November 27, 2026**, Low Pressure System 004 impacted the facilities envelope. Contributing stations captured critical telemetry detailing barometric pressure drops, rainfall intensity, wind vector dynamics, and envelope water intrusion under mild weather conditions. This system was not negatively impactful, but was worth capturing as a reference.
+
+| Metric | Recorded Value | Notes |
+| :--- | :--- | :--- |
+| **Min Barometric Pressure** | `1009.87 hPa` | Pressure drop observed during system impact |
+| **Max Barometric Pressure** | `1021.75 hPa` | Pre-storm/post-storm recovery baseline |
+| **Max Wind Speed** | `29.15 mph` | Recorded at rooftop station Polaris |
+| **Total Rainfall** | `0.98 in (24.89 mm)` | Aggregated rainfall across event window |
+
+---
+
+## **[LPS005 - Low Pressure System Five](./2026/LPS004%20-%20Low%20Pressure%20System%Five.pdf)**
+
+**Audit Window:** December 13, 2026 – December 16, 2026  
+**Primary Impact:** Mild wind and rain. Mesoscale “Heartbeat” Anomaly & Convective Outflow Couplet observed in barometric pressure data.
+
+### Executive Summary
+This is the fifth low pressure system to impact the ‘Goldilocks’ property currently being measured
+by contributors of The Regulus Project. “The Goldilocks property isn’t ballooning! Huge relief in
+that discovery.”- Charles Harding
+
+| Metric | Recorded Value | Notes |
+| :--- | :--- | :--- |
+| **Min Barometric Pressure** | `1003.93 hPa` | Pressure drop observed during system impact |
+| **Max Barometric Pressure** | `1024.1 hPa` | Pre-storm/post-storm recovery baseline |
+| **Max Wind Speed** | `27.49 mph` | Recorded at rooftop station Polaris |
+| **Total Rainfall** | `0.65 in (16.51 mm)` | Aggregated rainfall across event window |
 
 ---
 
