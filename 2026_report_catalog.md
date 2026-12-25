@@ -93,7 +93,7 @@ Between **November 24, 2026, and November 27, 2026**, Low Pressure System 004 im
 
 ---
 
-## **[LPS005 - Low Pressure System Five](./2026/LPS004%20-%20Low%20Pressure%20System%Five.pdf)**
+## **[LPS005 - Low Pressure System Five](./2026/LPS005%20-%20Low%20Pressure%20System%Five.pdf)**
 
 **Audit Window:** December 13, 2026 – December 16, 2026  
 **Primary Impact:** Mild wind and rain. Mesoscale “Heartbeat” Anomaly & Convective Outflow Couplet observed in barometric pressure data.
