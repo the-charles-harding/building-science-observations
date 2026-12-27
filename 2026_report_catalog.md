@@ -112,7 +112,7 @@ that discovery.”- Charles Harding
 
 ---
 
-## **[LPS006 - Low Pressure System Six](./2026/LPS006%20-%20Low%20Pressure%20System%Six.pdf)**
+## **[LPS006 - Low Pressure System Six](./2026/LPS006%20-%20Low%20Pressure%20System%20Six.pdf)**
 
 **Audit Window:** December 22, 2026 – December 25, 2026  
 **Primary Impact:** Record-breaking December rainfall.
