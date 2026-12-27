@@ -4,22 +4,28 @@ Welcome to Charles Hardings' building science archive. This contains curated rep
 
 ---
 
-## **Latest Report: [LPS005 - Low Pressure System Five](./2026/LPS005%20-%20Low%20Pressure%20System%Five.pdf)**
+## Latest Report: **[LPS006 - Low Pressure System Six](./2026/LPS006%20-%20Low%20Pressure%20System%Six.pdf)**
 
-**Audit Window:** December 13, 2026 – December 16, 2026  
-**Primary Impact:** Mild wind and rain. Mesoscale “Heartbeat” Anomaly & Convective Outflow Couplet observed in barometric pressure data.
+**Audit Window:** December 22, 2026 – December 25, 2026  
+**Primary Impact:** Record-breaking December rainfall.
 
 ### Executive Summary
-This is the fifth low pressure system to impact the ‘Goldilocks’ property currently being measured
-by contributors of The Regulus Project. “The Goldilocks property isn’t ballooning! Huge relief in
-that discovery.”- Charles Harding
+Unlike the rapid, lower-volume frontal passage recorded on December 13–16, this event delivered
+historic December rainfall across southeast Alabama. Onsite, the project registered 171.2 mm
+(6.74 in) while the broader system triggered Flash Flood Emergencies, washed-out roads, and
+localized totals of 10 to 13 inches in Dothan and southern Houston County. (_Although Dothan
+Regional Airport (KDHN) appears to have been outside the affected area._) Cross-referencing local 30–
+60 second building-science telemetry against regional aviation ASOS stations (KDHN, KEUF, KTOI)
+confirms the observed pressure and rainfall curves track squarely within the regional synoptic
+gradient.
 
 | Metric | Recorded Value | Notes |
 | :--- | :--- | :--- |
-| **Min Barometric Pressure** | `1003.93 hPa` | Pressure drop observed during system impact |
-| **Max Barometric Pressure** | `1024.1 hPa` | Pre-storm/post-storm recovery baseline |
-| **Max Wind Speed** | `27.49 mph` | Recorded at rooftop station Polaris |
-| **Total Rainfall** | `0.65 in (16.51 mm)` | Aggregated rainfall across event window |
+| **Min Barometric Pressure** | `1002.36 hPa` | Pressure drop observed during system impact |
+| **Max Barometric Pressure** | `1020.22 hPa` | Pre-storm/post-storm recovery baseline |
+| **Max Wind Speed** | `17.56 mph` | Recorded at rooftop station Polaris |
+| **Total Rainfall** | `6.74 in (171.20 mm)` | Aggregated rainfall across event window |
+
 
 ---
 
@@ -28,6 +34,16 @@ that discovery.”- Charles Harding
 
 ## Earlier Reports
 
+
+### **Latest Report: [LPS005 - Low Pressure System Five](./2026/LPS005%20-%20Low%20Pressure%20System%Five.pdf)**
+More information available within the compiled report. Observed December 13, 2026 – December 16, 2026  
+
+| Metric | Recorded Value | Notes |
+| :--- | :--- | :--- |
+| **Min Barometric Pressure** | `1003.93 hPa` | Pressure drop observed during system impact |
+| **Max Barometric Pressure** | `1024.1 hPa` | Pre-storm/post-storm recovery baseline |
+| **Max Wind Speed** | `27.49 mph` | Recorded at rooftop station Polaris |
+| **Total Rainfall** | `0.65 in (16.51 mm)` | Aggregated rainfall across event window |
 
 ---
 
@@ -40,6 +56,8 @@ More information available within the compiled report. Observed November 24, 202
 | **Max Barometric Pressure** | `1021.75 hPa` | Pre-storm/post-storm recovery baseline |
 | **Max Wind Speed** | `29.15 mph` | Recorded at rooftop station Polaris |
 | **Total Rainfall** | `0.98 in (24.89 mm)` | Aggregated rainfall across event window |
+
+---
 
 ### **[LPS003 - Hurricane Isaias](./2026/LPS003%20-%20Hurricane%20Isaias.pdf)**
 More information available within the compiled report. Observed October 9, 2026 – October 11, 2026.
